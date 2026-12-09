@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class MainDeportista {
+public class  MainDeportista {
 
     static void main(String[] args) {
 
