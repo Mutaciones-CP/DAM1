@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Tratamiento de Excepciones.iml" filepath="$PROJECT_DIR$/Tratamiento de Excepciones.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EjemploExcepciones.iml" filepath="$PROJECT_DIR$/EjemploExcepciones.iml" />
     </modules>
   </component>
 </project>
