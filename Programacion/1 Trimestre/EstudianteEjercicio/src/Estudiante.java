@@ -2,7 +2,7 @@ public class Estudiante {
     private int edad;
     private double nota;
     private String nombre;
-    private static int totalEstudiantes = 0;
+    static int totalEstudiantes = 0;
 
     public Estudiante(int edad, double nota, String nombre) {
         setEdad(edad);

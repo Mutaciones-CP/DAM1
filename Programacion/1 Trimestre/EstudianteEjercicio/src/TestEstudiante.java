@@ -23,5 +23,6 @@ public class TestEstudiante {
             System.out.println(e.getMessage());
         }
 
+        System.out.println(Estudiante.totalEstudiantes);
     }
 }
